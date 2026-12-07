@@ -1,0 +1,112 @@
+[0.000000] (-) TimerEvent: {}
+[0.000949] (aisd_motion) JobQueued: {'identifier': 'aisd_motion', 'dependencies': OrderedDict()}
+[0.001034] (aisd_vision) JobQueued: {'identifier': 'aisd_vision', 'dependencies': OrderedDict()}
+[0.001062] (aisd_motion) JobStarted: {'identifier': 'aisd_motion'}
+[0.091382] (aisd_vision) JobStarted: {'identifier': 'aisd_vision'}
+[0.099623] (-) TimerEvent: {}
+[0.199970] (-) TimerEvent: {}
+[0.300284] (-) TimerEvent: {}
+[0.400575] (-) TimerEvent: {}
+[0.500899] (-) TimerEvent: {}
+[0.601234] (-) TimerEvent: {}
+[0.701552] (-) TimerEvent: {}
+[0.801855] (-) TimerEvent: {}
+[0.902195] (-) TimerEvent: {}
+[1.002588] (-) TimerEvent: {}
+[1.103076] (-) TimerEvent: {}
+[1.204040] (-) TimerEvent: {}
+[1.305075] (-) TimerEvent: {}
+[1.406156] (-) TimerEvent: {}
+[1.506887] (-) TimerEvent: {}
+[1.607848] (-) TimerEvent: {}
+[1.708856] (-) TimerEvent: {}
+[1.809798] (-) TimerEvent: {}
+[1.910886] (-) TimerEvent: {}
+[2.011814] (-) TimerEvent: {}
+[2.041832] (aisd_vision) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/aisd_vision', 'build', '--build-base', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build', 'install', '--record', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/install.log', '--install-scripts', '$base/lib/aisd_vision', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/aisd_vision', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aisd'), ('SSH_CLIENT', '10.70.242.152 54359 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aisd/ros2_ws/install/aisd_msgs/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/aisd'), ('OLDPWD', '/home/aisd'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/aisd/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aisd'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/aisd/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/aisd/ros2_ws/install/vision:/home/aisd/ros2_ws/install/aisd_vision:/home/aisd/ros2_ws/install/aisd_motion:/home/aisd/ros2_ws/install/aisd_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision'), ('SSH_CONNECTION', '10.70.242.152 54359 10.70.181.161 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/vision/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/aisd_vision/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/aisd_motion/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/aisd_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/aisd/ros2_ws/install/aisd_msgs')]), 'shell': False}
+[2.049225] (aisd_motion) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/aisd_motion', 'build', '--build-base', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build', 'install', '--record', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/install.log', '--install-scripts', '$base/lib/aisd_motion', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/aisd_motion', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aisd'), ('SSH_CLIENT', '10.70.242.152 54359 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aisd/ros2_ws/install/aisd_msgs/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/aisd'), ('OLDPWD', '/home/aisd'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/aisd/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aisd'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/aisd/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/aisd/ros2_ws/install/vision:/home/aisd/ros2_ws/install/aisd_vision:/home/aisd/ros2_ws/install/aisd_motion:/home/aisd/ros2_ws/install/aisd_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion'), ('SSH_CONNECTION', '10.70.242.152 54359 10.70.181.161 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/vision/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/aisd_vision/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/aisd_motion/lib/python3.10/site-packages:/home/aisd/ros2_ws/install/aisd_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/aisd/ros2_ws/install/aisd_msgs')]), 'shell': False}
+[2.111924] (-) TimerEvent: {}
+[2.212249] (-) TimerEvent: {}
+[2.312583] (-) TimerEvent: {}
+[2.334736] (aisd_vision) StdoutLine: {'line': b'running egg_info\n'}
+[2.335626] (aisd_vision) StdoutLine: {'line': b'creating ../build/aisd_vision/aisd_vision.egg-info\n'}
+[2.335916] (aisd_vision) StdoutLine: {'line': b'writing ../build/aisd_vision/aisd_vision.egg-info/PKG-INFO\n'}
+[2.336288] (aisd_vision) StdoutLine: {'line': b'writing dependency_links to ../build/aisd_vision/aisd_vision.egg-info/dependency_links.txt\n'}
+[2.336534] (aisd_vision) StdoutLine: {'line': b'writing entry points to ../build/aisd_vision/aisd_vision.egg-info/entry_points.txt\n'}
+[2.336765] (aisd_vision) StdoutLine: {'line': b'writing requirements to ../build/aisd_vision/aisd_vision.egg-info/requires.txt\n'}
+[2.336982] (aisd_vision) StdoutLine: {'line': b'writing top-level names to ../build/aisd_vision/aisd_vision.egg-info/top_level.txt\n'}
+[2.337216] (aisd_vision) StdoutLine: {'line': b"writing manifest file '../build/aisd_vision/aisd_vision.egg-info/SOURCES.txt'\n"}
+[2.340395] (aisd_vision) StdoutLine: {'line': b"reading manifest file '../build/aisd_vision/aisd_vision.egg-info/SOURCES.txt'\n"}
+[2.342164] (aisd_motion) StdoutLine: {'line': b'running egg_info\n'}
+[2.342537] (aisd_vision) StdoutLine: {'line': b"writing manifest file '../build/aisd_vision/aisd_vision.egg-info/SOURCES.txt'\n"}
+[2.342872] (aisd_vision) StdoutLine: {'line': b'running build\n'}
+[2.343073] (aisd_vision) StdoutLine: {'line': b'running build_py\n'}
+[2.343280] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build\n'}
+[2.343462] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib\n'}
+[2.343596] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision\n'}
+[2.343799] (aisd_vision) StdoutLine: {'line': b'copying aisd_vision/hands.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision\n'}
+[2.344006] (aisd_motion) StdoutLine: {'line': b'creating ../build/aisd_motion/aisd_motion.egg-info\n'}
+[2.344140] (aisd_motion) StdoutLine: {'line': b'writing ../build/aisd_motion/aisd_motion.egg-info/PKG-INFO\n'}
+[2.344305] (aisd_motion) StdoutLine: {'line': b'writing dependency_links to ../build/aisd_motion/aisd_motion.egg-info/dependency_links.txt\n'}
+[2.344397] (aisd_motion) StdoutLine: {'line': b'writing entry points to ../build/aisd_motion/aisd_motion.egg-info/entry_points.txt\n'}
+[2.344473] (aisd_motion) StdoutLine: {'line': b'writing requirements to ../build/aisd_motion/aisd_motion.egg-info/requires.txt\n'}
+[2.344545] (aisd_motion) StdoutLine: {'line': b'writing top-level names to ../build/aisd_motion/aisd_motion.egg-info/top_level.txt\n'}
+[2.344617] (aisd_motion) StdoutLine: {'line': b"writing manifest file '../build/aisd_motion/aisd_motion.egg-info/SOURCES.txt'\n"}
+[2.346451] (aisd_motion) StdoutLine: {'line': b"reading manifest file '../build/aisd_motion/aisd_motion.egg-info/SOURCES.txt'\n"}
+[2.347367] (aisd_motion) StdoutLine: {'line': b"writing manifest file '../build/aisd_motion/aisd_motion.egg-info/SOURCES.txt'\n"}
+[2.347539] (aisd_motion) StdoutLine: {'line': b'running build\n'}
+[2.347694] (aisd_motion) StdoutLine: {'line': b'running build_py\n'}
+[2.347843] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build\n'}
+[2.347944] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib\n'}
+[2.348072] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion\n'}
+[2.348200] (aisd_motion) StdoutLine: {'line': b'copying aisd_motion/__init__.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion\n'}
+[2.348365] (aisd_motion) StdoutLine: {'line': b'copying aisd_motion/move.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion\n'}
+[2.392406] (aisd_vision) StdoutLine: {'line': b'copying aisd_vision/__init__.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision\n'}
+[2.392761] (aisd_vision) StdoutLine: {'line': b'copying aisd_vision/image_publisher.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision\n'}
+[2.393244] (aisd_vision) StdoutLine: {'line': b'running install\n'}
+[2.393642] (aisd_vision) StdoutLine: {'line': b'running install_lib\n'}
+[2.394563] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision\n'}
+[2.394781] (aisd_vision) StdoutLine: {'line': b'copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision/hands.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision\n'}
+[2.395023] (aisd_vision) StdoutLine: {'line': b'copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision/__init__.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision\n'}
+[2.395183] (aisd_vision) StdoutLine: {'line': b'copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/build/lib/aisd_vision/image_publisher.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision\n'}
+[2.395696] (aisd_vision) StdoutLine: {'line': b'byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision/hands.py to hands.cpython-310.pyc\n'}
+[2.396574] (aisd_vision) StdoutLine: {'line': b'byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision/__init__.py to __init__.cpython-310.pyc\n'}
+[2.396787] (aisd_vision) StdoutLine: {'line': b'byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision/image_publisher.py to image_publisher.cpython-310.pyc\n'}
+[2.397332] (aisd_vision) StdoutLine: {'line': b'running install_data\n'}
+[2.397621] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/share/ament_index\n'}
+[2.397861] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/share/ament_index/resource_index\n'}
+[2.398009] (aisd_vision) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/share/ament_index/resource_index/packages\n'}
+[2.398097] (aisd_vision) StdoutLine: {'line': b'copying resource/aisd_vision -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/share/ament_index/resource_index/packages\n'}
+[2.398182] (aisd_vision) StdoutLine: {'line': b'copying package.xml -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/share/aisd_vision\n'}
+[2.398263] (aisd_vision) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.400503] (aisd_vision) StdoutLine: {'line': b'Copying ../build/aisd_vision/aisd_vision.egg-info to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/python3.10/site-packages/aisd_vision-0.0.0-py3.10.egg-info\n'}
+[2.400820] (aisd_motion) StdoutLine: {'line': b'running install\n'}
+[2.401118] (aisd_motion) StdoutLine: {'line': b'running install_lib\n'}
+[2.402066] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion\n'}
+[2.402369] (aisd_vision) StdoutLine: {'line': b'running install_scripts\n'}
+[2.402609] (aisd_motion) StdoutLine: {'line': b'copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion/__init__.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion\n'}
+[2.402785] (aisd_motion) StdoutLine: {'line': b'copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion/move.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion\n'}
+[2.403444] (aisd_motion) StdoutLine: {'line': b'byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion/__init__.py to __init__.cpython-310.pyc\n'}
+[2.403792] (aisd_motion) StdoutLine: {'line': b'byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion/move.py to move.cpython-310.pyc\n'}
+[2.404671] (aisd_motion) StdoutLine: {'line': b'running install_data\n'}
+[2.405051] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index\n'}
+[2.405329] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index/resource_index\n'}
+[2.405550] (aisd_motion) StdoutLine: {'line': b'creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index/resource_index/packages\n'}
+[2.405718] (aisd_motion) StdoutLine: {'line': b'copying resource/aisd_motion -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index/resource_index/packages\n'}
+[2.405871] (aisd_motion) StdoutLine: {'line': b'copying package.xml -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/aisd_motion\n'}
+[2.406029] (aisd_motion) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.408978] (aisd_motion) StdoutLine: {'line': b'Copying ../build/aisd_motion/aisd_motion.egg-info to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion-0.0.0-py3.10.egg-info\n'}
+[2.410194] (aisd_motion) StdoutLine: {'line': b'running install_scripts\n'}
+[2.412686] (-) TimerEvent: {}
+[2.434679] (aisd_vision) StdoutLine: {'line': b'Installing hands script to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/aisd_vision\n'}
+[2.435028] (aisd_vision) StdoutLine: {'line': b'Installing image_publisher script to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_vision/lib/aisd_vision\n'}
+[2.435450] (aisd_vision) StdoutLine: {'line': b"writing list of installed files to '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_vision/install.log'\n"}
+[2.440881] (aisd_motion) StdoutLine: {'line': b'Installing move script to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/aisd_motion\n'}
+[2.441357] (aisd_motion) StdoutLine: {'line': b"writing list of installed files to '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/install.log'\n"}
+[2.475350] (aisd_vision) CommandEnded: {'returncode': 0}
+[2.512782] (-) TimerEvent: {}
+[2.614833] (-) TimerEvent: {}
+[2.619191] (aisd_vision) JobEnded: {'identifier': 'aisd_vision', 'rc': 0}
+[2.628017] (aisd_motion) CommandEnded: {'returncode': 0}
+[2.667576] (aisd_motion) JobEnded: {'identifier': 'aisd_motion', 'rc': 0}
+[2.672493] (-) EventReactorShutdown: {}

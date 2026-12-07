@@ -1,0 +1,37 @@
+[2.051s] Invoking command in '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/aisd_motion': PYTHONPATH=/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/aisd_motion build --build-base /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build install --record /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/install.log --install-scripts $base/lib/aisd_motion --single-version-externally-managed install_data
+[2.341s] running egg_info
+[2.343s] creating ../build/aisd_motion/aisd_motion.egg-info
+[2.343s] writing ../build/aisd_motion/aisd_motion.egg-info/PKG-INFO
+[2.343s] writing dependency_links to ../build/aisd_motion/aisd_motion.egg-info/dependency_links.txt
+[2.343s] writing entry points to ../build/aisd_motion/aisd_motion.egg-info/entry_points.txt
+[2.343s] writing requirements to ../build/aisd_motion/aisd_motion.egg-info/requires.txt
+[2.344s] writing top-level names to ../build/aisd_motion/aisd_motion.egg-info/top_level.txt
+[2.344s] writing manifest file '../build/aisd_motion/aisd_motion.egg-info/SOURCES.txt'
+[2.345s] reading manifest file '../build/aisd_motion/aisd_motion.egg-info/SOURCES.txt'
+[2.346s] writing manifest file '../build/aisd_motion/aisd_motion.egg-info/SOURCES.txt'
+[2.347s] running build
+[2.347s] running build_py
+[2.347s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build
+[2.347s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib
+[2.347s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion
+[2.347s] copying aisd_motion/__init__.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion
+[2.347s] copying aisd_motion/move.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion
+[2.400s] running install
+[2.400s] running install_lib
+[2.401s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion
+[2.402s] copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion/__init__.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion
+[2.402s] copying /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build/lib/aisd_motion/move.py -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion
+[2.403s] byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion/__init__.py to __init__.cpython-310.pyc
+[2.403s] byte-compiling /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion/move.py to move.cpython-310.pyc
+[2.404s] running install_data
+[2.404s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index
+[2.404s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index/resource_index
+[2.405s] creating /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index/resource_index/packages
+[2.405s] copying resource/aisd_motion -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/ament_index/resource_index/packages
+[2.405s] copying package.xml -> /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/share/aisd_motion
+[2.405s] running install_egg_info
+[2.408s] Copying ../build/aisd_motion/aisd_motion.egg-info to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages/aisd_motion-0.0.0-py3.10.egg-info
+[2.409s] running install_scripts
+[2.440s] Installing move script to /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/aisd_motion
+[2.440s] writing list of installed files to '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/install.log'
+[2.628s] Invoked command in '/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/aisd_motion' returned '0': PYTHONPATH=/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/install/aisd_motion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/aisd_motion build --build-base /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/build install --record /home/aisd/ros2_ws/src/assignment-2-ros-2-and-vision-group4/build/aisd_motion/install.log --install-scripts $base/lib/aisd_motion --single-version-externally-managed install_data
