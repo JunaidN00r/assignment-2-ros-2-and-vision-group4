@@ -24,8 +24,8 @@ def unr_deepspeech_client(filename):
         listener = rospy.ServiceProxy('listen', Listen)
         resp1 = listener(filename)
         return resp1.prediction
-    except rospy.ServiceException, e:
-        print "Service call failed: %s"%e
+    except rospy.ServiceException as e:
+        print("Service call failed: %s"%e)
 
 def is_silent(snd_data):
     "Returns 'True' if below the 'silent' threshold"
@@ -152,7 +152,7 @@ if __name__ == "__main__":
             # Ref: https://stackoverflow.com/a/39677871
             for i in range(0, numdevices):
                 if (p.get_device_info_by_host_api_device_index(0, i).get('maxInputChannels')) > 0:
-                    print "Input Device id ", i, " - ", p.get_device_info_by_host_api_device_index(0, i).get('name')
+                    print("Input Device id ", i, " - ", p.get_device_info_by_host_api_device_index(0, i).get('name'))
             sys.exit(0)
         else:
             try:
@@ -172,7 +172,7 @@ if __name__ == "__main__":
             print("Unable to find default device. Here are the available audio devices: ")
             for i in range(0, numdevices):
                 if (p.get_device_info_by_host_api_device_index(0, i).get('maxInputChannels')) > 0:
-                    print "Input Device id ", i, " - ", p.get_device_info_by_host_api_device_index(0, i).get('name')
+                    print ("Input Device id ", i, " - ", p.get_device_info_by_host_api_device_index(0, i).get('name'))
             sys.exit(1)
     else:
         print("usage: rosrun unr_deepspeech unr_deepspeech_client.py [audio_device_index]")

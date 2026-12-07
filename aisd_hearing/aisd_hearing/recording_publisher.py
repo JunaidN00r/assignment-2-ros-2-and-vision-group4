@@ -36,16 +36,16 @@ class RecordingPublisher(Node):
         ##################################
         audio_path = get_package_share_directory('aisd_hearing')
         audio_path =  audio_path + "/recordings"
-        device = find_device(sys.argv)
-        rate = 16000
+        device = 12
+        rate = 48000
         while 1:
             current_time = str(self.get_clock().now().nanoseconds)
             audio_file = "{}/{}.wav".format(audio_path, current_time)
 
             try:
                 record_to_file(audio_file, rate=rate, device=device)
-            except:
-                print("Error recording audio. Check your audio device index.")
+            except Exception as e:
+                print("Error recording audio: {}".format(e))
                 sys.exit(1)
         
             msg = String()
@@ -54,11 +54,50 @@ class RecordingPublisher(Node):
 
 ##############################
 # There are 6 methods needed from unr_deepspeech_client.py
-# Your task here is to figure out which methods those are, and paste them
-# here in place of this comment
-# You are not required to make those methods part of the
-# RecordingPublsher class definition, but that would be better programming style.
-##############################
+def record_to_file(path, rate=16000, device=None):
+    data = record(rate, device)
+    data = normalize(data)
+    write_wav_to_file(path, data, rate)
+
+def record(rate=16000, device=None):
+    p = pyaudio.PyAudio()
+    stream = p.open(format=FORMAT,
+                    channels=1,
+                    rate=rate,
+                    input=True,
+                    frames_per_buffer=CHUNK_SIZE,
+                    input_device_index=device)
+    
+    print("* recording")
+    frames = []
+    
+    # Record for 8 seconds (adjust this number if you want longer/shorter recordings)
+    for i in range(0, int(rate / CHUNK_SIZE * 8)):
+        data = stream.read(CHUNK_SIZE, exception_on_overflow=False)
+        frames.append(data)
+        
+    print("* done recording")
+    
+    stream.stop_stream()
+    stream.close()
+    p.terminate()
+    
+    return b''.join(frames)
+
+def is_silent(data):
+    return max(data) < THRESHOLD
+
+def normalize(data):
+    # Normalization logic if needed
+    return data
+
+def write_wav_to_file(path, data, rate):
+    wf = wave.open(path, 'wb')
+    wf.setnchannels(1)
+    wf.setsampwidth(2) # 16-bit
+    wf.setframerate(rate)
+    wf.writeframes(data)
+    wf.close()
 
 def find_device(args):
     p = pyaudio.PyAudio()
@@ -103,8 +142,12 @@ def find_device(args):
     return device
         
 def main(args=None):
-   ############################
-   # Place the standard code for a publisher here
-   ############################
+    rclpy.init(args=args)
+    # Look for the class name defined at the top of your file.
+    # It is likely called RecordingPublisher
+    node = RecordingPublisher()
+    rclpy.spin(node)
+    node.destroy_node()
+    rclpy.shutdown()
 if __name__ == "__main__":
     main()

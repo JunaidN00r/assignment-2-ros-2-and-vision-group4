@@ -46,9 +46,13 @@ class WordsPublisher(Node):
         return transcription['text'].strip()
 
 def main(args=None):
-   ############################
-   # Place the standard code for a publisher here
-   ############################
+    rclpy.init(args=args)
+    # Look for the class name defined at the top of your file.
+    # It is likely called WordsPublisher or WordsPublisherNode
+    node = WordsPublisher()
+    rclpy.spin(node)
+    node.destroy_node()
+    rclpy.shutdown()
 
 if __name__ == "__main__":
     main()
