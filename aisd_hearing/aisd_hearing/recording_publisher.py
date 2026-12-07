@@ -5,7 +5,7 @@ import sys
 from array import array
 from struct import pack
 import os
-
+import time
 import pyaudio
 import wave
 import audioop
@@ -51,6 +51,7 @@ class RecordingPublisher(Node):
             msg = String()
             msg.data = audio_file
             self.publisher_.publish(msg)
+            time.sleep(8)
 
 ##############################
 # There are 6 methods needed from unr_deepspeech_client.py

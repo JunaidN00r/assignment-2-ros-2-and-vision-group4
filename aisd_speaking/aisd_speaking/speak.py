@@ -1,4 +1,4 @@
-import os
+import subprocess
 from gtts import gTTS
 from aisd_msgs.srv import Speak
 import rclpy
@@ -10,10 +10,34 @@ class SpeakService(Node):
         self.srv = self.create_service(Speak, 'speak', self.speak_callback)
 
     def speak_callback(self, request, response):
-        temp_file = "/tmp/tts_output.mp3"
-        gTTS(text=request.words, lang='en').save(temp_file)
-        os.system(f"ffplay -nodisp -autoexit -loglevel quiet {temp_file}")
-        response.response = "OK"
+        if not request.words.strip():
+            response.response = "Ignored"
+            return response
+
+        mp3_file = "/tmp/tts_output.mp3"
+        wav_file = "/tmp/tts_output.wav"
+
+        try:
+            # 1. Generate the MP3
+            gTTS(text=request.words, lang='en').save(mp3_file)
+            
+            # 2. Convert to WAV using ffmpeg
+            subprocess.run(["ffmpeg", "-y", "-i", mp3_file, wav_file], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            
+            # 3. Play using paplay (the PulseAudio player)
+            # We capture the output so if it fails, we can read the error.
+            result = subprocess.run(["aplay", wav_file], capture_output=True, text=True)
+            
+            if result.returncode != 0:
+                self.get_logger().error(f"paplay failed: {result.stderr}")
+                response.response = "ERROR"
+            else:
+                response.response = "OK"
+                
+        except Exception as e:
+            self.get_logger().error(f"Exception: {e}")
+            response.response = "ERROR"
+        
         return response
 
 def main(args=None):
